@@ -1,0 +1,5 @@
+# Git 周报生成系统依赖
+agent-framework>=1.0.0rc6
+agent-framework-openai>=1.0.0rc6
+python-dotenv>=1.0.0
+pydantic>=2.0.0
